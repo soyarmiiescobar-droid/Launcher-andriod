@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXA Rubí Launcher</string>
+    <string name="nexa_title">NEXA</string>
+    <string name="nexa_sub">3D MOBILE</string>
+    <string name="nexa_ruby">Rubí</string>
+    <string name="nexa_edition">EDICIÓN</string>
+    <string name="weather_start">Comenzar</string>
+    <string name="weather_tap">Pulsar para ver clima</string>
+    <string name="search_hint">Buscar apps o en Google…</string>
+    <string name="drawer_title">Todas las aplicaciones</string>
+</resources>
