@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ruby_dark">#140206</color>
+    <color name="ruby_mid">#59081A</color>
+    <color name="ruby_bright">#E0113D</color>
+    <color name="ruby_glow">#FF4B72</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_soft">#E6FFFFFF</color>
+    <color name="white_muted">#B3FFFFFF</color>
+</resources>
